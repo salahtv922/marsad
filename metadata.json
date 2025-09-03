@@ -1,0 +1,5 @@
+{
+  "name": "Sahel Security Monitor",
+  "description": "An AI-powered web application for journalists to aggregate, analyze, and generate daily security reports for the Sahel region, ensuring every piece of information is linked to a verifiable source.",
+  "requestFramePermissions": []
+}
